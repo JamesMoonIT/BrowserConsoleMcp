@@ -2,9 +2,8 @@
 
 An MCP (Model Context Protocol) server that lets an AI agent read a live Chrome
 tab's **console output**, **uncaught exceptions**, and **DOM / computed styles**
-over the Chrome DevTools Protocol (CDP). Built for debugging the RosterMe web head
-(and any other local web app) at e.g. `localhost:5555` without copy-pasting the
-console by hand.
+over the Chrome DevTools Protocol (CDP). Built for debugging any local web app
+at e.g. `localhost:5555` without copy-pasting the console by hand.
 
 It is a stdio MCP server written in C# (.NET 10) using the official
 `ModelContextProtocol` SDK. It talks raw CDP over a WebSocket, so it has no
